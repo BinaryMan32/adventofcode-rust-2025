@@ -11,4 +11,6 @@ itertools = "0.14.0"
 lazy-regex = "3.4.1"
 num = "0.4.1"
 phf = { version = "0.13.1", features = ["macros"] }
+
+[dev-dependencies]
 rstest = "0.26.1"
